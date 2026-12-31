@@ -96,4 +96,4 @@ $ui-interaction Сохрани выбранные публичные фильт�
 
 ## Автор
 
-Алексей Котлов · **KOTLOV.md** · [@kotlov11](https://t.me/kotlov11)
+Алексей Котлов · [@kotlov11](https://t.me/kotlov11) · [Telegram-канал KOTLOV.md](https://t.me/kotlov_blog)
