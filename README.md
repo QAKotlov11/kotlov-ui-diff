@@ -1,6 +1,8 @@
 # KOTLOV / UI.diff
 
-**6 навыков для Codex · 50 примеров улучшения интерфейсов · на русском языке**
+**6 навыков для Codex и Claude Code · 50 примеров улучшения интерфейсов на русском языке**
+
+Быстрый старт в [Codex CLI](#быстрый-старт-в-codex-cli) или [Claude Code](#быстрый-старт-в-claude-code) · [Выбор навыка](#выбор-навыка)
 
 Список сообщений ещё загружается, а человек уже видит «Нет сообщений». Один и тот же экран должен по-разному реагировать на ожидание, пустой ответ и сбой.
 
@@ -39,6 +41,26 @@ $ui-design:ui-review Найди главную помеху при оформл�
 
 Проверить установку можно командой `codex plugin list -m ui-design-skills`. Плагин называется `ui-design`, каталог — `ui-design-skills`. Если уже установили навыки по одному, используйте короткие имена, например `$ui-review`. Достаточно одного способа установки.
 
+## Быстрый старт в Claude Code
+
+1. Скачайте и распакуйте [весь набор](https://github.com/QAKotlov11/kotlov-ui-diff/releases/latest/download/kotlov-ui-diff.zip) или [только ui-review](https://github.com/QAKotlov11/kotlov-ui-diff/releases/latest/download/ui-review.zip). В полном наборе папки навыков лежат в `plugins/ui-design/skills/`, в отдельном архиве — сразу в корне.
+2. Создайте в корне проекта папку `.claude/skills/`, если её ещё нет. Скопируйте в неё нужные папки `ui-*` целиком. Для всех локальных проектов используйте `~/.claude/skills/`. Пример пути для одного проекта — `.claude/skills/ui-review/SKILL.md`.
+3. Откройте проект в Claude Code и проверьте список командой `/skills`. Приложите скриншот или укажите страницу проекта и введите запрос.
+
+```text
+/ui-review Найди главную помеху при оформлении заказа.
+Предложи минимальную правку и способ проверить результат. Код не меняй.
+```
+
+Для проверки загрузки чата используйте `ui-interaction`.
+
+```text
+/ui-interaction Исправь ложное «Нет сообщений» при медленной загрузке.
+Сохрани оформление списка. Проверь ответ с записями, пустой ответ и сбой.
+```
+
+Подробнее об [установке и вызове навыков в Claude Code](https://code.claude.com/docs/en/skills).
+
 ## Выбор навыка
 
 Для общей оценки приложите скриншот или назовите страницу проекта. Если знаете, что исправить, выберите один профильный навык.
@@ -52,7 +74,7 @@ $ui-design:ui-review Найди главную помеху при оформл�
 | [Компоненты интерфейса](plugins/ui-design/skills/ui-components/SKILL.md) · `ui-components` | Выбрать подходящий элемент управления, связать действие с объектом | [8 ситуаций](plugins/ui-design/skills/ui-components/references/examples.md) |
 | [Поведение интерфейса](plugins/ui-design/skills/ui-interaction/SKILL.md) · `ui-interaction` | Исправить загрузку, фокус, переходы, фильтры и обратную связь | [8 ситуаций](plugins/ui-design/skills/ui-interaction/references/examples.md) |
 
-## Установка из ZIP
+## Установка плагина Codex из ZIP
 
 [Скачайте архив с плагином](https://github.com/QAKotlov11/kotlov-ui-diff/releases/latest/download/kotlov-ui-diff.zip), распакуйте его и перейдите в каталог с этим README. Рядом должны быть папки `plugins` и `.agents`. В терминале macOS или Linux выполните команды из этой папки.
 
@@ -63,7 +85,7 @@ codex plugin add ui-design@ui-design-skills
 
 Оставьте каталог на месте как локальный источник плагина. Подробнее об устройстве пакета читайте в [документации OpenAI](https://developers.openai.com/plugins/build/plugins).
 
-## Установка отдельного навыка
+## Установка отдельного навыка в Codex
 
 Скопируйте нужные папки целиком из [plugins/ui-design/skills](plugins/ui-design/skills). Можно также скачать ZIP нужного навыка из [релиза](https://github.com/QAKotlov11/kotlov-ui-diff/releases/latest). Выберите место установки.
 
@@ -75,6 +97,8 @@ codex plugin add ui-design@ui-design-skills
 Откройте проект в Codex и выберите навык через `$`. Если список не обновился, перезапустите Codex. См. [инструкцию OpenAI по навыкам](https://learn.chatgpt.com/docs/build-skills).
 
 ## Запросы для отдельно установленных навыков
+
+Ниже приведены команды для Codex. В Claude Code замените `$` на `/`, например `$ui-copy` на `/ui-copy`. Текст задачи остаётся тем же.
 
 ```text
 $ui-review Оцени подтверждение заказа на этом снимке. Назови главную проблему и способ её проверить. Код не меняй.
