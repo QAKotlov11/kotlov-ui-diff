@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ui-design",
+  "version": "1.0.0",
+  "description": "Шесть навыков для аудита и точечных улучшений интерфейса. 50 примеров с промтами, ожидаемым эффектом и проверками.",
+  "author": {
+    "name": "@kotlov11",
+    "url": "https://t.me/kotlov11"
+  }
+}

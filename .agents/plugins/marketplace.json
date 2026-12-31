@@ -1,0 +1,20 @@
+{
+  "name": "ui-design-skills",
+  "interface": {
+    "displayName": "UI Design Skills"
+  },
+  "plugins": [
+    {
+      "name": "ui-design",
+      "source": {
+        "source": "local",
+        "path": "./plugins/ui-design"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Design"
+    }
+  ]
+}
